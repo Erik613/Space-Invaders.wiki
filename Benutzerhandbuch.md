@@ -4,7 +4,7 @@ Die Anwendung ist lediglich als Schulprojekt vorgesehen und dient nicht dem komm
 
 # Start der Anwendung
 Beim Start der Anwendung erscheint ein Startmenü. Mit diesem kann über die Maus interagiert werden. In der Mitte des Bildschirms befindet sich, unter dem Logo, der Start-Button, der durch ein SpaceInvaders-Icon gekennzeichnet ist. 
-------BILD_PLACEHOLDER---------------
+![Startscreen](ressources/img/startscreen.png)
 
 Um ein Spiel zu starten muss der Nutzer auf den Start-Button klicken. Anschließend wird er zum eigentlichen Spielbildschirm weitergeleitet.
 
@@ -16,7 +16,12 @@ Die einzige Möglichkeit zu gewinnen ist jeden Eindringling auszulöschen und so
 
 # Steuerung
 Über den Spielverlauf hat der Spieler die Möglichkeit den Spielcharakter entlang des unteren Bildschirmrandes mit den Pfeiltasten links und rechts zu bewegen. Mit der Leertaste können Geschosse abgeben werden.
------Bildplaceholder------
+
+![Bewegung links/rechts](ressources/img/bewegung.png) Bewegung links/rechts
+
+![Schießen](ressources/img/shoot.jpg) Schießen
+
+![Schießen](ressources/img/maus.png) Die Menübildschirme werden mit der Maus gesteuert
 
 # Ende des Spiels
 Das Spiel endet sobald der Spieler unter den in 3. Genannten Bedingungen gewonnen oder verloren hat.
@@ -25,6 +30,7 @@ Ohne notwendige Interaktion wird der Nutzer nach … Sekunden zurück zum Startb
 
 # Anwendung beenden
 Zu jedem Zeitpunkt der Anwendung kann der Nutzer diese beenden, indem er auf das X am oberen rechten Fensterrand klickt.
-------placeholder--------
+
+![Anwendung schließen](ressources/img/close.png)
 
 
